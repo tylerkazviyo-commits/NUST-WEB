@@ -1,0 +1,6 @@
+{
+  "name": "NUST Portal",
+  "description": "NUST Zimbabwe Student Marks and Registration Portal, featuring student and admin/lecturer dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

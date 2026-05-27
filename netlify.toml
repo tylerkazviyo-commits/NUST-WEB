@@ -1,0 +1,17 @@
+# Netlify Configuration File
+# This file configures the build settings and routing rules for Netlify deployments.
+
+[build]
+  # The command Netlify runs to build your React + Vite application
+  command = "npm run build"
+  
+  # The output directory that Vite builds into, which Netlify will deploy as static files
+  publish = "dist"
+
+# Configure standard SPA redirects so that refreshing the page or direct access
+# to client-side sub-routes doesn't cause a "404 Page Not Found" error.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
